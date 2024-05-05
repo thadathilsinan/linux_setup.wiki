@@ -2,6 +2,52 @@
 
 hyprland (window manager)
 
+xdg-desktop-portal-hyprland
+
+xdg-desktop-portal
+
+xautolock (Auto lock screen)
+
+gum
+
+fontconfig
+
+pacman-contrib
+
+trizen
+
+neovim
+
+starship (Terminal shell customizations)
+
+picom (X Compositor)
+
+grim (screenshot utility)
+
+slurp (Select a region in wayland screen)
+
+xclip (Clipboard)
+
+swappy (Snapshot editing tool)
+
+python
+
+python-pywal (Change color scheme)
+
+sed (Stream editor)
+
+libpulse (Volume control utils)
+
+wireplumber (Volume control)
+
+piperwire
+
+pulseaudio
+
+playerctl (Audio/ video controls)
+
+qalculate-gtk (calculator)
+
 rofi-wayland (App menu, Clipboard history,etc)
 
 alacritty (terminal)

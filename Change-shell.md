@@ -1,6 +1,6 @@
 ## Introduction
 By default in most cases the default shell for the user will be 'bash'.
-We can chnage this into any other shell which has more features like fish, zsh, etc.
+We can change this into any other shell which has more features like fish, zsh, etc.
 
 ## How to change shell?
 Before changing the shell, we have to install the new shell binary. We can use our distro package managers to do this.

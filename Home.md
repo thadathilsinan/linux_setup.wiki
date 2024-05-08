@@ -1,7 +1,7 @@
 ## Easy install
 Install the dotfiles using the command below
 ```bash
-curl -o- https://raw.githubusercontent.com/thadathilsinan/linux_setup/main/install.sh > instal_dot.sh && bash install_dot.sh
+curl -o- https://raw.githubusercontent.com/thadathilsinan/linux_setup/main/install.sh > install_dot.sh && bash install_dot.sh
 ```
 
 ## Packages to install

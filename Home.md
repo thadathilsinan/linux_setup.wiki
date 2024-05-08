@@ -30,7 +30,9 @@ neovim
 
 starship (Terminal shell customizations)
 
-picom (X Compositor)
+picom
+***
+ (X Compositor)
 
 grim (screenshot utility)
 

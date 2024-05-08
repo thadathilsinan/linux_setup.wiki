@@ -8,6 +8,10 @@ xdg-desktop-portal
 
 xautolock (Auto lock screen)
 
+polkit-gnome
+
+libnotify
+
 gum
 
 fontconfig

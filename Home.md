@@ -4,6 +4,10 @@ hyprland (window manager)
 
 xdg-desktop-portal-hyprland
 
+ttf-firacode-nerd (Font)
+
+ttf-fira-sans (Font)
+
 xdg-desktop-portal
 
 pavucontrol (audio control)

@@ -6,6 +6,8 @@ xdg-desktop-portal-hyprland
 
 xdg-desktop-portal
 
+pavucontrol (audio control)
+
 xautolock (Auto lock screen)
 
 polkit-gnome

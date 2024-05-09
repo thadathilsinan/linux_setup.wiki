@@ -4,6 +4,11 @@ Install the dotfiles using the command below
 curl -o- https://raw.githubusercontent.com/thadathilsinan/linux_setup/main/install.sh > install_dot.sh && bash install_dot.sh
 ```
 
+If evolve is not working properly, then do
+```bash
+sudo chown -R $USER:$USER <flutter-installation-home-dir>
+```
+
 ## Packages to install
 
 xdg-user-dirs (For some apps that depends on the application directories to work)

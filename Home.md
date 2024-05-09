@@ -6,6 +6,8 @@ curl -o- https://raw.githubusercontent.com/thadathilsinan/linux_setup/main/insta
 
 ## Packages to install
 
+xdg-user-dirs (For some apps that depends on the application directories to work)
+
 unzip (Archive unzip tool)
 
 hyprland (window manager)

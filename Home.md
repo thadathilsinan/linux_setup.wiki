@@ -6,6 +6,8 @@ curl -o- https://raw.githubusercontent.com/thadathilsinan/linux_setup/main/insta
 
 ## Packages to install
 
+unzip (Archive unzip tool)
+
 hyprland (window manager)
 
 xdg-desktop-portal-hyprland

@@ -9,6 +9,9 @@ If evolve is not working properly, then do
 sudo chown -R $USER:$USER <flutter-installation-home-dir>
 ```
 
+If there are any errors related to wal package,
+Try to install wal using yay
+
 ## Packages to install
 
 xdg-user-dirs (For some apps that depends on the application directories to work)

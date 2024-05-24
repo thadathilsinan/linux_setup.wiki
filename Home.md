@@ -12,6 +12,10 @@ sudo chown -R $USER:$USER <flutter-installation-home-dir>
 If there are any errors related to wal package,
 Try to install wal using yay
 
+
+### Bluetooth issues
+If bluetooth is not properly working, then check if the bluetooth.service is enabled and running in your system using the 'systemctl' tool
+
 ## Packages to install
 
 xdg-user-dirs (For some apps that depends on the application directories to work)

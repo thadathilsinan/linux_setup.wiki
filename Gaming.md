@@ -34,3 +34,13 @@ sudo pacman -S --needed lib32-mesa vulkan-radeon lib32-vulkan-radeon vulkan-icd-
 ```bash
 sudo pacman -S --needed lib32-mesa vulkan-intel lib32-vulkan-intel vulkan-icd-loader lib32-vulkan-icd-loader
 ```
+
+## Steam and Lutris
+
+To install Windows games in Linux, we need to have a windows runtime, for this we are using Wine. WineTricks program is used to install any dependencies into our Wine Prefix. (like VSCpp 2012, etc.)
+
+```bash
+yay -S wine winetricks
+```
+
+

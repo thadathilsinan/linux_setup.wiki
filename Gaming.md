@@ -43,4 +43,26 @@ To install Windows games in Linux, we need to have a windows runtime, for this w
 yay -S wine winetricks
 ```
 
+We are using proton to install our games in a default wine prefix, to install any version of proton, we have to install 'protonup-qt'
 
+```bash
+yay -S protonup-qt
+```
+
+Finally we have to install Lutris and Steam as the launchers for the games
+(Some games requires Steam to launch the game. So install both Lutris and Steam)
+
+```bash
+yay -S steam lutris
+```
+
+### Install Proton Versions
+
+Once steam/lutris is installed, Install the required version of Proton to Lutris or Steam using ProtonUp-Qt tool.
+(Use the ProtonGE for FSR support for the games)
+
+## APP ID issues in some games
+
+If you face any launch issues related to the APP ID for steam supported games, Add a new parameter while launching the game
+
+STEAM_COMPAT_APP_ID=0

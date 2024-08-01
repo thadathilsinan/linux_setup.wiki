@@ -18,3 +18,7 @@ override-compositor=enabled
 scroll-factor=0.2
 ```
 
+# Customize theme
+We need to install a tool to set the theme for both GTK3 and GTK4 apps.
+
+Link to the tool: [Evolve 1.2](https://www.patreon.com/posts/evolve-v1-2-98779456?l=it)

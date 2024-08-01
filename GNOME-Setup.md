@@ -13,6 +13,8 @@ Link to the tool git repo: [libinput-config](https://gitlab.com/warningnonpotabl
 We need to build, install the tool from the source code and then do:
 1. Create a new file "/etc/libinput.conf"
 2. Add the content given below to that file
-`override-compositor=enabled
-scroll-factor=0.2`
+```
+override-compositor=enabled
+scroll-factor=0.2
+```
 

@@ -16,6 +16,15 @@ Try to install wal using yay
 ### Bluetooth issues
 If bluetooth is not properly working, then check if the bluetooth.service is enabled and running in your system using the 'systemctl' tool
 
+### Fix Android emulator issues
+Add the belo lines as custom config in hyprland
+
+```
+env = QT_QPA_PLATFORM,wayland;xcb
+env = WLR_NO_HARDWARE_CURSORS, 1
+env = WLR_RENDERER_ALLOW_SOFTWARE, 1
+```
+
 ## Packages to install
 
 xdg-user-dirs (For some apps that depends on the application directories to work)

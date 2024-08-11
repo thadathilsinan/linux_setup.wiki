@@ -12,6 +12,8 @@ sudo chown -R $USER:$USER <flutter-installation-home-dir>
 If there are any errors related to wal package,
 Try to install wal using yay
 
+### Screensharing issue
+After the installation make sure that the `,bitdepth,10` at the end of the monitor configuration. Otherwise screenshare will not work properly.
 
 ### Bluetooth issues
 If bluetooth is not properly working, then check if the bluetooth.service is enabled and running in your system using the 'systemctl' tool
